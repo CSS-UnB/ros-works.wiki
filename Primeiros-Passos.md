@@ -1,4 +1,4 @@
-## Getting Started
+## Primeiros Passos
 
 A versão LTS Robotic Operational System (ROS) atualmente é a Kinectic (09/2017).
 Este guia basea-se, portanto na instalação e primeira execução da distribuição [ROS Kinectic](http://wiki.ros.org/kinetic/Installation/Ubuntu).
@@ -6,7 +6,7 @@ Caso deseje aventurar-se na versão mais recente, o ROS Lunar, começe por [aqui
 
 ### Hardware Setup
 
-#### Ubuntu setup
+#### Ubuntu
 
 Os único sistemas operacionais compatíveis com o ROS (Oficialmente) são o Ubuntu e o Debian.
 Recomenda-se a instalação do Ubuntu xenial, também LTS.
