@@ -36,6 +36,8 @@ Após uma olhada na [documentação](http://docs.ros.org/api/geometry_msgs/html/
 
 ### Movimentação em Python
 
+#### Imports
+
 Primeiramente, em nosso código Python, é necessário realizar as chamadas:
 
 ``` python
@@ -44,6 +46,7 @@ from geometry_msgs.msg import Twist
 ```
 Neste trecho, realiza-se o import do pacote rospy, para gerenciar a interface ROS e Python, e a declaração do tipo de mensagem que será utilizado: _geometry_msgs/Twist_.
 
+#### Criação Nó e Publisher
 
 Para comunicar-se com o tópico de velocidade do simulador, é necessário criar um objeto *Publisher*, capaz de publicar mensagens para o tópico _/turtle1/cmg_vel_. 
 Dessa forma, podemos complementar o código da seguinte maneira:
@@ -56,6 +59,8 @@ pub = rospy.Publisher('turtle1/cmd_vel', Twist, queue_size = 1)
 A chamada rospy.init_node inicializa um novo nó ROS no sistema. O nóque estamos desenvolvendo será referido pelo nome _pub_vel_. Vale mencionar que não podem estar em execução nós de mesmo nome. 
 Em seguida, cria-se o objeto _pub_ como publisher para o tópico de velocidade. Note que também é necessário declarar a classe de mensagem que será enviada e o tamanho do buffer de mensagens adimitido.
 
+#### Publicar Velocidade
+
 Em seguida, resta definir quais velocidades serão enviadas ao simulador.
 Esta operação pode ser realizada em uma função, que recebe o valor de velocidade e o objeto publisher como parâmetros.
 
@@ -67,6 +72,8 @@ def move_angular(vel, pub):
 ```
 
 Realiza-se a chamada de uma variável auxiliar do tipo Twist, _vel_msg_, para armazenar a informação de velocidade angular que será enviada ao turtlesim. Embora este exemplo refira-se ao movimento de rotação da tartaruga, funções semelhantes podem movimentá-la linearmente.
+
+#### Loop Principal
 
 Por fim, resta criar o loop principal do programa.
 
