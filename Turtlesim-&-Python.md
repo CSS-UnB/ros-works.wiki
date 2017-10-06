@@ -110,7 +110,7 @@ def waituntill (time, pub, vel_msg):
 ### Observações sobre a malha aberta
 Observou-se que o modelo do simulador não é ideal e possui um erro associado à cinemática do ambiente. Foi feito um controlador de velocidade angular de malha aberta e os resultados de erro associado podem ser encontrados abaixo:
 
-* goal_theta = 1.570796rad
+* goal_theta = 1.570796 rad
 *     w = 0.02 | e_theta = 0.002964
 *     w = 0.05 | e_theta = 0.009204
 *     w = 0.10 | e_theta = 0.019603
