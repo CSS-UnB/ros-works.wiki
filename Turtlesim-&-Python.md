@@ -85,3 +85,11 @@ while not rospy.is_shutdown():
 ```
 
 Neste caso, o loop consiste em publicar a velocidade de rotação 1 metro por segundo com a frequência definida por _rate_.
+
+#### Loop Principal
+
+Para executar o programa, os seguintes comandos devem ser seguidos:
+
+``` bash
+python turtesim_control.py
+```
