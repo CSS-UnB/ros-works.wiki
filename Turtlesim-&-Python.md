@@ -93,3 +93,17 @@ Para executar o programa, os seguintes comandos devem ser seguidos:
 ``` bash
 python turtesim_control.py
 ```
+
+#### Loop de Movimentação
+Observou-se que o turtlesim necessita de comandos sequenciais para realizar sua movimentação. Portanto, precisa-se criar um loop de publish para que o movimento seja realizado.
+
+``` python
+def waituntill (time, pub, vel_msg):
+    now = rospy.get_time()
+    finish = now + time
+
+    while now < finish:
+        #rospy.loginfo("loop")
+        pub.publish(vel_msg)
+        now = rospy.get_time()
+```
