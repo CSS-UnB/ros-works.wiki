@@ -107,3 +107,14 @@ def waituntill (time, pub, vel_msg):
         pub.publish(vel_msg)
         now = rospy.get_time()
 ```
+### Observações sobre a malha aberta
+Observou-se que o modelo do simulador não é ideal e possui um erro associado à cinemática do ambiente. Foi feito um controlador de velocidade angular de malha aberta e os resultados de erro associado podem ser encontrados abaixo:
+
+* goal_theta = 1.570796rad
+*     w = 0.02 | e_theta = 0.002964
+*     w = 0.05 | e_theta = 0.009204
+*     w = 0.10 | e_theta = 0.019603
+*     w = 0.50 | e_theta = 0.077204
+*     w = 1.00 | e_theta = 0.125203
+*     w = 5.00 | e_theta = 0.909204
+*     w = 10.0 | e_theta = 1.469203
