@@ -58,10 +58,26 @@ Caso encontre um erro, certifique-se de ter instalado os pré-requisitos.
 A criação de pacotes a partir da ferramenta catkin-tools pode ser realizada de maneira bem direta.
 A partir da chamada:
 ```(bash)
+cd ~/ros_works_ws/src/
 catkin create pkg [PKG_NAME]
 ```
 Em que [PKG_NAME] é o nome do pacote a ser criado.
+É criada, então, uma pasta de nome [PKG_NAME] com dois arquivos padrão:
 
+* package.xml
+* CMakeLists.txt
+
+Esses arquivos contêm informação essencial para a compilação e funcionamento adequados do pacote.
+
+#### package.xml
+Este arquivo contêm as definições básicas do pacote.
+Algumas delas podem ser preenchidas automaticamente a partir da chamada padrão do projeto ROS-Works:
 ```(bash)
 catkin create pkg [PKG_NAME] --maintainer CSS-UnB ieee.css.unb@gmail.com --license MIT --rosdistro kinetic
 ```
+Note que, ao criar um pacote pelo comando acima, algumas informações do arquivo package.xml já se encontrarão preenchidos.
+Ainda é necessário adicionar as dependências particulares deste pacote, como por exemplo:
+* roscpp (C++ ROS)
+* rospy (Python ROS)
+* gtest (C++ Unit-Testing)
+
