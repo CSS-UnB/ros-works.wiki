@@ -52,3 +52,16 @@ Em seguida, inicializamos o workspace pelo seguinte comando:
 catkin init
 ```
 Caso encontre um erro, certifique-se de ter instalado os pré-requisitos.
+
+#### Criação de Pacotes
+
+A criação de pacotes a partir da ferramenta catkin-tools pode ser realizada de maneira bem direta.
+A partir da chamada:
+```(bash)
+catkin create pkg [PKG_NAME]
+```
+Em que [PKG_NAME] é o nome do pacote a ser criado.
+
+```(bash)
+catkin create pkg [PKG_NAME] --maintainer CSS-UnB ieee.css.unb@gmail.com --license MIT --rosdistro kinetic
+```
