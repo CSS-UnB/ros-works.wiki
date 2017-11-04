@@ -78,6 +78,16 @@ catkin create pkg [PKG_NAME] --maintainer CSS-UnB ieee.css.unb@gmail.com --licen
 Note que, ao criar um pacote pelo comando acima, algumas informações do arquivo package.xml já se encontrarão preenchidos.
 Ainda é necessário adicionar as dependências particulares deste pacote, como por exemplo:
 * roscpp (C++ ROS)
+```(bash)
+<depend>roscpp</depend>
+```
 * rospy (Python ROS)
+```(bash)
+<depend>rospy</depend>
+```
 * gtest (C++ Unit-Testing)
+```(bash)
+<test_depend>gtest</test_depend>
+```
+Outros exemplos encontram-se comentados no arquivo package.xml.
 
