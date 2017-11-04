@@ -20,7 +20,35 @@ Pode ser instalado diretamente no PC, ou em uma máquina virtual (VM).
 A documentação oficial ROS apresenta um guia de instalação completo para o Ubuntu.
 Seguindo as orientações [desta](http://wiki.ros.org/kinetic/Installation/Ubuntu) página (com uma boa conexão de internet) leva à instalação em alguns minutos. 
 
-### Próximos Passos
-Extraídos do [ROS tutorials](http://wiki.ros.org/ROS/Tutorials)
-* Como configurar seu workspace? [link](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment).
-* Introdução aos ROS Topics. [link](http://wiki.ros.org/pt_BR/ROS/Tutorials/UnderstandingTopics).
+### Pré-Requisitos
+
+Conforme orientado pelas boas práticas do grupo de pesquisa ETHZ — Autonomous Systems Lab ([link](https://github.com/ethz-asl/ros_best_practices/wiki)), utiliza-se como padrão no ROS-Works a ferramenta [catkin-tools](https://catkin-tools.readthedocs.io/en/latest/) para gerenciamento e compilação de pacotes.
+
+Para instalá-la:
+```(bash)
+sudo apt-get update
+sudo apt-get install python-catkin-tools
+```
+Seus comandos fundamentais serão explorados a seguir.
+
+### Próximos Passos (ROS-Works)
+
+#### Configurar seu Workspace
+
+Por padrão, workspaces ROS são criados no diretório home/ (também chamado ~/) do Ubuntu.
+Escolhemos chamá-lo: ros_works_ws. Dentro dele, a única pasta exigida para criação de um workspace é a pasta src/.
+Podemos criá-los pelos seguintes comandos no terminal:
+
+```(bash)
+cd ~
+mkdir ros_works_ws
+cd ros_works_ws
+mkdir src/
+```
+
+Em seguida, inicializamos o workspace pelo seguinte comando:
+
+```(bash)
+catkin init
+```
+Caso encontre um erro, certifique-se de ter instalado os pré-requisitos.
