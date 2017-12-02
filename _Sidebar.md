@@ -8,3 +8,4 @@
 #### Estudos de Caso
 * [Turtlesim & Python](https://github.com/CSS-UnB/ros-works/wiki/Turtlesim-&-Python)
 * [Turtlesim Closed Loop](https://github.com/CSS-UnB/ros-works/wiki/Turtlesim-&-Python:-Controle-em-Malha-Fechada)
+* [Turtles Swarm (TODO)](https://github.com/CSS-UnB/ros-works/wiki/Turtles-Swarm)
