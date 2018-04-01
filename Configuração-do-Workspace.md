@@ -23,6 +23,7 @@ Caso encontre um erro, certifique-se de ter instalado os [pré-requisitos](https
 Para importar um pacote já existente no nosso git, basta clonar ele para sua pasta src com o seguinte comando:
 
  ```(bash)
+cd src
 git clone [link_repositorio]
 ```
 
