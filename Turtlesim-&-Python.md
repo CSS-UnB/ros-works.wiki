@@ -1,5 +1,7 @@
 ## Introdução ao turtlesim
 
+O código desenvolvido neste estudo de caso pode ser encontrado em github.com/CSS-UnB/ros-works-turtlesim
+
 A programação em linguagem Python é gerenciada pelo pacote *rospy*. Nesta página propõe-se uma forma de interagir com o simulador [turtlesim](http://wiki.ros.org/turtlesim) a partir de nós publisher e subscriber em Python.
 
 ### Iniciar turtlesim
