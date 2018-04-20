@@ -13,7 +13,7 @@ Em uma delas, execute o comando:
 $ roscore
 ```
 
-Este comando prepara o seu computador para as interfaçes do ROS.
+Este comando prepara o seu computador para as interfaces do ROS.
 Então, no outro terminal, compile o pacote turtlesim e chame o simulador:
 
 ``` bash
@@ -33,7 +33,8 @@ O tipo de mensagem recebido, ou publicado por qualquer tópico pode ser visualiz
 $ rostopic info /turtle1/cmg_vel
 ```
 
-A deste comando deve informar-lhe que o tipo de mensagem esperado pelo tópico é _geometry_msgs/Twist_.
+A chamada deste comando deve informar-lhe que o tipo de mensagem esperado pelo tópico.
+Nesse caso é o _geometry_msgs/Twist_.
 Após uma olhada na [documentação](http://docs.ros.org/api/geometry_msgs/html/msg/Twist.html) da mensagem, é possível perceber que ela possui dois campos: Twist.linear e Twist.angular, que representam as velocidades linar e angular da tartaruga.
 
 ### Movimentação em Python
