@@ -18,7 +18,7 @@ Pode ser instalado diretamente no PC, ou em uma máquina virtual (VM).
 ### Instalação ROS Kinectic
 
 A documentação oficial ROS apresenta um guia de instalação completo para o Ubuntu.
-Seguindo as orientações [desta](http://wiki.ros.org/kinetic/Installation/Ubuntu) página (com uma boa conexão de internet) leva à instalação em alguns minutos. 
+Seguindo as orientações [desta](http://wiki.ros.org/kinetic/Installation/Ubuntu) página (com uma boa conexão de internet) leva à instalação em alguns minutos. Certifique-se de seguir todos os passos antes de continuar a configuracao.
 
 ### Pré-Requisitos
 
