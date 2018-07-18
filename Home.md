@@ -14,7 +14,7 @@ O projeto ROS Works pretende tornar-se referência na Universidade de Brasília 
 
 ### Princípios
 * Desenvolvimento em Código Aberto;
-* Documentação Clara e Eficiente;
+* Documentação Clara e Eficiente [7];
 * Desenvolvimento Orientado a Testes (TDD) [6];
 * Contribuir em projetos próximos da UnB.
 
@@ -25,3 +25,4 @@ O projeto ROS Works pretende tornar-se referência na Universidade de Brasília 
 * http://www.ros.org/is-ros-for-me/
 * http://www.ros.org/testimonials/
 * http://wiki.ros.org/UnitTesting
+* https://github.com/ethz-asl/ros_best_practices/wiki
